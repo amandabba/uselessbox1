@@ -1,2 +1,2 @@
 # uselessbox1
-A very basic useless mechanism, using two servos
+A very basic wiring diagram & code for a useless mechanism, using two servos
